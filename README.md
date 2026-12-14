@@ -1,0 +1,4 @@
+# Lost in Translation — development build
+Open index.html in a browser with internet access for D3, or run `python -m http.server 8000` in this directory. Upload the three web files to a static host. No credentials required.
+
+This is a first implementation of nine views, not the final proposal compliance build. Assumed initial values and exposure splits are illustrative; original Python prototype was not supplied, so parity is unverified. Timeline uses a before/after table and post-migration lines rather than stacked area; exposure view and network are simplified; scenario comparison is fixed rather than pinnable. Full keyboard chart inspection, peer evaluation, source verification, browser testing, and deployment remain outstanding. Numerical smoke tests checked zero rates, zero use limit, invalid input and baseline bounds using Node. AI generated the implementation; student should review and validate against original prototype.
